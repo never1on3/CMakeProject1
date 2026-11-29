@@ -15,5 +15,6 @@ project ("CMakeProject1")
 add_subdirectory("Hospital-lab")
 add_subdirectory("templates_hw2")
 add_subdirectory("class_template")
+add_subdirectory("fgsgfserfefwfeswefef")
 
 
