@@ -80,8 +80,7 @@ public:
 		else if (getType() == Type::Char) { std::cout << "Char: " << c << std::endl; }
 	}
 
-	void printHistory() {};
-
+	void printHistory() {/*каксделатьнезнаю*/};
 	void toDouble()
 	{
 		if (type == Type::Double) { return; }
