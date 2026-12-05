@@ -19,8 +19,9 @@ TEST(IsPrimeTest, PrimeNumbers) {
 }
 TEST(IsPrimeTest, NonPrimeNumbers) {
     EXPECT_FALSE(isPrime(4));
-    EXPECT_FALSE(isPrime(0));
+    EXPECT_FALSE(isPrime(9));
 }
+
 TEST(IsPrimeTest, One) {
     EXPECT_FALSE(isPrime(1)); // Ожидаем false, но функция с багом вернёт true -> тест упадёт!
 }
