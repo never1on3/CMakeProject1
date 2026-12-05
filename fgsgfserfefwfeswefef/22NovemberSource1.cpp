@@ -66,43 +66,27 @@ private:
 	};
 public:
 
-	Value(int v) : type(Type::Int), i(v), historySize(1) 
-	{
-		history[0] = Type::Int;
-	}
+	Value(int v) : type(Type::Int), i(v), historySize(1) { history[0] = Type::Int; }
 
-	Value(double v) : type(Type::Double), d(v), historySize(1) 
-	{
-		history[0] = Type::Double;
-	}
+	Value(double v) : type(Type::Double), d(v), historySize(1) { history[0] = Type::Double; }
 
-	Value(char v) : type(Type::Char), c(v), historySize(1)
-	{
-		history[0] = Type::Char;
-	}
+	Value(char v) : type(Type::Char), c(v), historySize(1) { history[0] = Type::Char; }
 
 	Type getType() const { return type; }
-	void print()
+	void print() const
 	{
 		if (getType() == Type::Int) { std::cout << "int: " << i << std::endl; }
 		else if (getType() == Type::Double) { std::cout << "Double: " << d << std::endl; }
 		else if (getType() == Type::Char) { std::cout << "Char: " << c << std::endl; }
-		else
-		{
-			std::cout << "err\n";
-			std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-			std::cin.clear();
-		}
 	}
 
-	void printHistory() {};
-
+	void printHistory() {/*каксделатьнезнаю*/};
 	void toDouble()
 	{
 		if (type == Type::Double) { return; }
 		if (type == Type::Int) { d = static_cast<double>(i); }
 		else if (type == Type::Char) { d = static_cast<double>(c); }
-		type == Type::Double;
+		type = Type::Double;
 		if (historySize < 10) { history[historySize++] = Type::Double; }
 		totalChanges++;
 	};
@@ -120,7 +104,7 @@ public:
 		if (type == Type::Char) { return; }
 		if (type == Type::Double) { auto dint = static_cast<int>(d); c = static_cast<char>(dint); }
 		else if (type == Type::Int) { c = static_cast<char>(i); }
-		type == Type::Char;
+		type = Type::Char;
 		if (historySize < 10) { history[historySize++] = Type::Int; }
 		totalChanges++;
 	};
