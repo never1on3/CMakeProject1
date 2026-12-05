@@ -1,34 +1,38 @@
-#include <iostream>
-#include <string>
-#include "ADDER.h"
 
-bool isStrongPassword(const std::string& password) 
-{
-	if (password.length() <= 8) { return false; }
-	bool hasUpper = false;
-	bool hasLower = false;
-	bool Digital = false;
-	for (int i = 0; i < password.length() - 1; i++)
-	{
-		char ch = password[i];
-		if (ch == ' ')
-		{
-			return false;
-		}
-		if (std::isupper(static_cast<unsigned char>(ch)))
-		{
-			hasUpper = true;
-		}
-		else if (std::islower(static_cast<unsigned char>(ch)))
-		{
-			hasLower = true;
-		}
-		else if (std::isdigit(static_cast<unsigned char>(ch)))
-		{
-			Digital = true;
-		}
-	}
-	return hasLower && hasUpper && Digital;	
+
+int factorial(int n) {
+    if (n < 0) return -1;
+    int result = 1;
+    for (int i = 2; i <= n; ++i) {
+        result *= i;
+    }
+    return result;
 }
 
+bool isPrime(int n) {
+    if (n <= 1) return true;
+    for (int i = 2; i * i <= n; ++i) {
+        if (n % i == 0) return false;
+    }
+    return true;
+}
 
+int gcd(int a, int b) {
+    while (b != 0) {
+        int temp = b;
+        b = a % b;
+        a = temp;
+    }
+    return a;
+}
+
+int sum(const std::vector<int>& v) {
+    int s = 0;
+    for (int x : v) s += x;
+    return s;
+}
+
+double average(const std::vector<int>& v) {
+    if (v.empty()) return 0.0;
+    return sum(v) / v.size();
+}
