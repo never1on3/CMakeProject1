@@ -1,10 +1,6 @@
 #include <gtest/gtest.h>
 #include "functions.hpp"
 
-int main() {
-    ::testing::InitGoogleTest();
-    return RUN_ALL_TESTS();
-}
 // ============================================================
 // ТЕСТЫ ДЛЯ factorial (правильная функция)
 // ============================================================
