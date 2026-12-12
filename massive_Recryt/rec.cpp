@@ -5,6 +5,7 @@
 #include <iomanip>
 #include <algorithm>
 #include <string>
+#include "windows.h"
 #include <sstream>
 
 using Clock = std::chrono::high_resolution_clock;
@@ -122,7 +123,9 @@ void print_bar(double value, double max_value, int max_width = 50) {
 }
 
 int main() {
-    std::vector<int> sizes = { 100, 1000, 10000 };
+    std::vector<int> sizes = { 100, 10000, 40000 };
+    SetConsoleOutputCP(CP_UTF8); 
+    SetConsoleCP(CP_UTF8);
 
     std::cout << "Замеряем алгоритмы... Это займёт несколько секунд.\n\n";
 
