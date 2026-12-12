@@ -17,5 +17,6 @@ add_subdirectory("templates_hw2")
 add_subdirectory("class_template")
 add_subdirectory("fgsgfserfefwfeswefef")
 add_subdirectory("kkpo")
+add_subdirectory("massive_Recryt")
 
 
