@@ -1,7 +1,7 @@
 ﻿# CMakeList.txt: файл проекта CMake верхнего уровня; проведите глобальную конфигурацию
 # и включите сюда подпроекты.
 #
-cmake_minimum_required (VERSION 3.10)
+cmake_minimum_required (VERSION 3.16)
 
 # Включение горячей перезагрузки для компиляторов MSVC, если поддерживается.
 if (POLICY CMP0141)
@@ -18,5 +18,6 @@ add_subdirectory("class_template")
 add_subdirectory("fgsgfserfefwfeswefef")
 add_subdirectory("kkpo")
 add_subdirectory("massive_Recryt")
+add_subdirectory("geometry_lab")
 
 
