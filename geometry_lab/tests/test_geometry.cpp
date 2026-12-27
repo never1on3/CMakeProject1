@@ -20,5 +20,8 @@ int main() {
     assert(nearly_equal(geometry::polyline_length(path, 1), 0.0));
     assert(nearly_equal(geometry::polyline_length(nullptr, 0), 0.0));
 
+	assert(nearly_equal(geometry::rectangle_area(3.0, 4.0), 12.0));
+    assert(nearly_equal(geometry::rectangle_area(2.5, 12.5), 31.5));
+	assert(nearly_equal(geometry::rectangle_area(0.0, 0.0), 0.0));
     std::cout << "All geometry tests passed.\n";
 }
