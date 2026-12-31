@@ -19,5 +19,6 @@ add_subdirectory("fgsgfserfefwfeswefef")
 add_subdirectory("kkpo")
 add_subdirectory("massive_Recryt")
 add_subdirectory("geometry_lab")
+add_subdirectory("final_project")
 
 
