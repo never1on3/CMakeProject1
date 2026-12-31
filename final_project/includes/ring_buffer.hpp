@@ -4,7 +4,7 @@
 template <typename T, size_t N>
 class RingBuffer
 {
-	static_assert(N > 0, "Размер RingBuffer должен быть больше 0");
+	static_assert(N > 0, "N больше 0");
 
 private:
 	std::array<T, N> storage;
